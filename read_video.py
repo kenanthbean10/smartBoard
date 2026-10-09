@@ -9,6 +9,9 @@ import cv2   # OpenCV: the computer vision library
 # 0 = the first camera on the laptop.
 # CAP_DSHOW = use Windows' DirectShow system (faster and more reliable on Windows).
 cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
+# Ask the camera for 1280 x 720 (HD) instead of the default 640 x 480
+cap.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
+cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
 
 # Stop the program if the camera cannot be opened
 if not cap.isOpened():
