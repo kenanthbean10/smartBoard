@@ -1,0 +1,8 @@
+# Words the dictionary must know (names, course terms). Add your own, one or more per line.
+OpenCV Python TrOCR CRAFT MediaPipe EasyOCR pixel pixels
+Canny Sobel Hough Gaussian Laplacian histogram convolution kernel kernels
+threshold thresholding segmentation homography perspective morphology
+dilation erosion opening closing contour contours HSV RGB BGR grayscale
+CNN transformer transformers dataset datasets epoch epochs
+Kenan UVT Timisoara
+Cosmin Christmas Merry Happy Professor Student

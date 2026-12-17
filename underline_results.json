@@ -1,0 +1,214 @@
+{
+ "synthetic": {
+  "counts": {
+   "Hough (no checks)": {
+    "tp": 205,
+    "fp": 307,
+    "fn": 1,
+    "tn": 141
+   },
+   "Hough + my checks": {
+    "tp": 133,
+    "fp": 57,
+    "fn": 73,
+    "tn": 391
+   },
+   "Opening (no checks)": {
+    "tp": 206,
+    "fp": 246,
+    "fn": 0,
+    "tn": 202
+   },
+   "Opening + my checks (final)": {
+    "tp": 145,
+    "fp": 55,
+    "fn": 61,
+    "tn": 393
+   }
+  },
+  "ms": {
+   "Hough (no checks)": 7.656637019987708,
+   "Hough + my checks": 13.243350046676218,
+   "Opening (no checks)": 0.934232733340347,
+   "Opening + my checks (final)": 6.385534679990694
+  },
+  "by_condition": {
+   "Hough (no checks)": {
+    "paper edge": {
+     "lines": 154,
+     "correct": 82
+    },
+    "coloured ink": {
+     "lines": 497,
+     "correct": 258
+    },
+    "tilted underline (> 2\u00b0)": {
+     "lines": 67,
+     "correct": 66
+    },
+    "dash in text": {
+     "lines": 92,
+     "correct": 38
+    },
+    "ruled paper": {
+     "lines": 219,
+     "correct": 63
+    },
+    "double underline": {
+     "lines": 31,
+     "correct": 31
+    },
+    "plain paper": {
+     "lines": 224,
+     "correct": 153
+    },
+    "shadow line": {
+     "lines": 171,
+     "correct": 87
+    }
+   },
+   "Hough + my checks": {
+    "paper edge": {
+     "lines": 154,
+     "correct": 126
+    },
+    "coloured ink": {
+     "lines": 497,
+     "correct": 404
+    },
+    "tilted underline (> 2\u00b0)": {
+     "lines": 67,
+     "correct": 39
+    },
+    "dash in text": {
+     "lines": 92,
+     "correct": 64
+    },
+    "ruled paper": {
+     "lines": 219,
+     "correct": 168
+    },
+    "double underline": {
+     "lines": 31,
+     "correct": 12
+    },
+    "plain paper": {
+     "lines": 224,
+     "correct": 179
+    },
+    "shadow line": {
+     "lines": 171,
+     "correct": 140
+    }
+   },
+   "Opening (no checks)": {
+    "paper edge": {
+     "lines": 154,
+     "correct": 102
+    },
+    "coloured ink": {
+     "lines": 497,
+     "correct": 302
+    },
+    "tilted underline (> 2\u00b0)": {
+     "lines": 67,
+     "correct": 67
+    },
+    "dash in text": {
+     "lines": 92,
+     "correct": 40
+    },
+    "ruled paper": {
+     "lines": 219,
+     "correct": 63
+    },
+    "double underline": {
+     "lines": 31,
+     "correct": 31
+    },
+    "plain paper": {
+     "lines": 224,
+     "correct": 183
+    },
+    "shadow line": {
+     "lines": 171,
+     "correct": 106
+    }
+   },
+   "Opening + my checks (final)": {
+    "paper edge": {
+     "lines": 154,
+     "correct": 129
+    },
+    "coloured ink": {
+     "lines": 497,
+     "correct": 409
+    },
+    "tilted underline (> 2\u00b0)": {
+     "lines": 67,
+     "correct": 50
+    },
+    "dash in text": {
+     "lines": 92,
+     "correct": 64
+    },
+    "ruled paper": {
+     "lines": 219,
+     "correct": 170
+    },
+    "double underline": {
+     "lines": 31,
+     "correct": 21
+    },
+    "plain paper": {
+     "lines": 224,
+     "correct": 187
+    },
+    "shadow line": {
+     "lines": 171,
+     "correct": 140
+    }
+   }
+  },
+  "pages": 150,
+  "lines": 654,
+  "underlined": 206
+ },
+ "real": {
+  "counts": {
+   "Hough (no checks)": {
+    "tp": 4,
+    "fp": 2,
+    "fn": 0,
+    "tn": 7
+   },
+   "Hough + my checks": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 1,
+    "tn": 9
+   },
+   "Opening (no checks)": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 9
+   },
+   "Opening + my checks (final)": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 9
+   }
+  },
+  "ms": {
+   "Hough (no checks)": 5.442776857177835,
+   "Hough + my checks": 9.92919385719558,
+   "Opening (no checks)": 0.8951688571089887,
+   "Opening + my checks (final)": 5.439953428646861
+  },
+  "pages": 7,
+  "lines": 13,
+  "underlined": 4
+ }
+}

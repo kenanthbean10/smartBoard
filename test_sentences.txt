@@ -1,0 +1,47 @@
+Hello class
+welcome to the lecture
+
+* Exam on Monday
+
+Edge detection
+finds the borders
+
+* Homework is due Friday
+
+Machine learning
+needs good data
+
+Thank you
+see you next week
+
+Image filtering
+removes noise
+
+* Read chapter five
+
+Corners are
+strong features
+
+Optical flow
+tracks motion
+
+* Project due Sunday
+
+Cameras need
+calibration
+
+* Bring your laptop
+
+Deep learning
+uses many layers
+
+Train and test
+on different data
+
+* Office hours Wednesday
+
+Questions are
+always welcome
+
+Have a nice
+weekend

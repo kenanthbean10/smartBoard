@@ -1,0 +1,338 @@
+[
+ {
+  "method": "median",
+  "scenario": "paper",
+  "F1_A": 0.8214463344275341,
+  "F1_B": 0.4002463054187192,
+  "precision_B": 1.0,
+  "recall_B": 0.2501924557351809,
+  "ghost_mean": 6468.9375,
+  "ghost_max": 35652,
+  "residue": 0.6298571134868418,
+  "pages": 1,
+  "correct": 0,
+  "false": 1,
+  "missed": 2,
+  "ms": 17.62560877173751,
+  "cells": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 0
+  },
+  "erase": {
+   "tp": 0,
+   "fn": 1,
+   "fp": 0,
+   "tn": 9
+  }
+ },
+ {
+  "method": "mog2",
+  "scenario": "paper",
+  "F1_A": 1.0,
+  "F1_B": 1.0,
+  "precision_B": 1.0,
+  "recall_B": 1.0,
+  "ghost_mean": 4593.015625,
+  "ghost_max": 24811,
+  "residue": 0.5789645010964912,
+  "pages": 4,
+  "correct": 2,
+  "false": 2,
+  "missed": 0,
+  "ms": 47.61092636956817,
+  "cells": {
+   "tp": 87607,
+   "fp": 94682,
+   "fn": 5996,
+   "tn": 986371
+  },
+  "erase": {
+   "tp": 1,
+   "fn": 0,
+   "fp": 2,
+   "tn": 7
+  }
+ },
+ {
+  "method": "knn",
+  "scenario": "paper",
+  "F1_A": 1.0,
+  "F1_B": 1.0,
+  "precision_B": 1.0,
+  "recall_B": 1.0,
+  "ghost_mean": 3588.9140625,
+  "ghost_max": 18750,
+  "residue": 0.487489720394737,
+  "pages": 3,
+  "correct": 1,
+  "false": 2,
+  "missed": 1,
+  "ms": 47.115161217389115,
+  "cells": {
+   "tp": 88846,
+   "fp": 103728,
+   "fn": 4757,
+   "tn": 977325
+  },
+  "erase": {
+   "tp": 0,
+   "fn": 1,
+   "fp": 2,
+   "tn": 7
+  }
+ },
+ {
+  "method": "mask",
+  "scenario": "paper",
+  "F1_A": 1.0,
+  "F1_B": 1.0,
+  "precision_B": 1.0,
+  "recall_B": 1.0,
+  "ghost_mean": 16656.5,
+  "ghost_max": 27453,
+  "residue": 1.9778251781798248,
+  "pages": 1,
+  "correct": 1,
+  "false": 0,
+  "missed": 1,
+  "ms": 50.3171062888217,
+  "cells": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 93603,
+   "tn": 1081053
+  },
+  "erase": {
+   "tp": 0,
+   "fn": 1,
+   "fp": 0,
+   "tn": 9
+  }
+ },
+ {
+  "method": "hybrid",
+  "scenario": "paper",
+  "F1_A": 1.0,
+  "F1_B": 1.0,
+  "precision_B": 1.0,
+  "recall_B": 1.0,
+  "ghost_mean": 17252.375,
+  "ghost_max": 40412,
+  "residue": 2.5097142269736845,
+  "pages": 1,
+  "correct": 1,
+  "false": 0,
+  "missed": 1,
+  "ms": 48.29929654813822,
+  "cells": {
+   "tp": 63559,
+   "fp": 66232,
+   "fn": 30044,
+   "tn": 1014821
+  },
+  "erase": {
+   "tp": 0,
+   "fn": 1,
+   "fp": 0,
+   "tn": 9
+  }
+ },
+ {
+  "method": "final",
+  "scenario": "paper",
+  "F1_A": 1.0,
+  "F1_B": 1.0,
+  "precision_B": 1.0,
+  "recall_B": 1.0,
+  "ghost_mean": 391.140625,
+  "ghost_max": 5438,
+  "residue": 0.0554224917763158,
+  "pages": 2,
+  "correct": 2,
+  "false": 0,
+  "missed": 0,
+  "ms": 57.07184393322794,
+  "cells": {
+   "tp": 93585,
+   "fp": 88409,
+   "fn": 18,
+   "tn": 992644
+  },
+  "erase": {
+   "tp": 1,
+   "fn": 0,
+   "fp": 0,
+   "tn": 9
+  }
+ },
+ {
+  "method": "median",
+  "scenario": "classroom",
+  "F1_A": 0.45819448747193775,
+  "F1_B": 0.2580620713581301,
+  "precision_B": 0.1997334274177741,
+  "recall_B": 0.3645111624326405,
+  "ghost_mean": 30706.640625,
+  "ghost_max": 56222,
+  "residue": 5.437462308114035,
+  "pages": 1,
+  "correct": 0,
+  "false": 1,
+  "missed": 2,
+  "ms": 16.951038397515944,
+  "cells": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 0
+  },
+  "erase": {
+   "tp": 0,
+   "fn": 1,
+   "fp": 0,
+   "tn": 9
+  }
+ },
+ {
+  "method": "mog2",
+  "scenario": "classroom",
+  "F1_A": 1.0,
+  "F1_B": 1.0,
+  "precision_B": 1.0,
+  "recall_B": 1.0,
+  "ghost_mean": 444.625,
+  "ghost_max": 5836,
+  "residue": 0.06743935032894738,
+  "pages": 2,
+  "correct": 2,
+  "false": 0,
+  "missed": 0,
+  "ms": 45.86423138199041,
+  "cells": {
+   "tp": 275926,
+   "fp": 98867,
+   "fn": 138,
+   "tn": 799725
+  },
+  "erase": {
+   "tp": 1,
+   "fn": 0,
+   "fp": 0,
+   "tn": 9
+  }
+ },
+ {
+  "method": "knn",
+  "scenario": "classroom",
+  "F1_A": 1.0,
+  "F1_B": 1.0,
+  "precision_B": 1.0,
+  "recall_B": 1.0,
+  "ghost_mean": 378.328125,
+  "ghost_max": 5838,
+  "residue": 0.05872395833333334,
+  "pages": 2,
+  "correct": 2,
+  "false": 0,
+  "missed": 0,
+  "ms": 46.131843318322375,
+  "cells": {
+   "tp": 276063,
+   "fp": 110638,
+   "fn": 1,
+   "tn": 787954
+  },
+  "erase": {
+   "tp": 1,
+   "fn": 0,
+   "fp": 0,
+   "tn": 9
+  }
+ },
+ {
+  "method": "mask",
+  "scenario": "classroom",
+  "F1_A": 1.0,
+  "F1_B": 1.0,
+  "precision_B": 1.0,
+  "recall_B": 1.0,
+  "ghost_mean": 3430.4296875,
+  "ghost_max": 10882,
+  "residue": 0.43659025493421055,
+  "pages": 2,
+  "correct": 1,
+  "false": 1,
+  "missed": 1,
+  "ms": 48.36501923447131,
+  "cells": {
+   "tp": 270215,
+   "fp": 10990,
+   "fn": 5849,
+   "tn": 887602
+  },
+  "erase": {
+   "tp": 1,
+   "fn": 0,
+   "fp": 0,
+   "tn": 9
+  }
+ },
+ {
+  "method": "hybrid",
+  "scenario": "classroom",
+  "F1_A": 1.0,
+  "F1_B": 1.0,
+  "precision_B": 1.0,
+  "recall_B": 1.0,
+  "ghost_mean": 1314.6796875,
+  "ghost_max": 5682,
+  "residue": 0.10545847039473683,
+  "pages": 2,
+  "correct": 2,
+  "false": 0,
+  "missed": 0,
+  "ms": 46.49624620341761,
+  "cells": {
+   "tp": 274746,
+   "fp": 89608,
+   "fn": 1318,
+   "tn": 808984
+  },
+  "erase": {
+   "tp": 1,
+   "fn": 0,
+   "fp": 0,
+   "tn": 9
+  }
+ },
+ {
+  "method": "final",
+  "scenario": "classroom",
+  "F1_A": 1.0,
+  "F1_B": 1.0,
+  "precision_B": 1.0,
+  "recall_B": 1.0,
+  "ghost_mean": 386.9375,
+  "ghost_max": 5515,
+  "residue": 0.055311129385964906,
+  "pages": 2,
+  "correct": 2,
+  "false": 0,
+  "missed": 0,
+  "ms": 56.57782634161303,
+  "cells": {
+   "tp": 276064,
+   "fp": 103357,
+   "fn": 0,
+   "tn": 795235
+  },
+  "erase": {
+   "tp": 1,
+   "fn": 0,
+   "fp": 0,
+   "tn": 9
+  }
+ }
+]

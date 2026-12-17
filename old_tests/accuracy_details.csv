@@ -1,0 +1,21 @@
+setting,picture,truth,read,CER %,WER %,word accuracy %
+A  TrOCR alone (old),pages\page_1_color.png,Hello class,humanism going / for youn / heat and lots,290.9,350.0,0.0
+A  TrOCR alone (old),pages\page_2_color.png,Computer Vision,vote / he,73.3,100.0,0.0
+A  TrOCR alone (old),pages\page_3_color.png,Edge detection,chapter 2 / that is mystory / and that is,214.3,400.0,0.0
+A  TrOCR alone (old),pages\page_4_color.png,Hough transform,that is / am,73.3,150.0,0.0
+A  TrOCR alone (old),pages\page_5_color.png,Today we learn OpenCV,itis reutting / good for / people tosya,138.1,150.0,0.0
+B  + beam search,pages\page_1_color.png,Hello class,humanism going / for youn / heat and lots,290.9,350.0,0.0
+B  + beam search,pages\page_2_color.png,Computer Vision,vote / he,73.3,100.0,0.0
+B  + beam search,pages\page_3_color.png,Edge detection,chapter 2 / that is mystory / and that is,214.3,400.0,0.0
+B  + beam search,pages\page_4_color.png,Hough transform,that is / am,73.3,150.0,0.0
+B  + beam search,pages\page_5_color.png,Today we learn OpenCV,itis reugling / good for / people tosya,138.1,150.0,0.0
+C  + ink image,pages\page_1_color.png,Hello class,hi man is Gary / for . your . Young / heat and lots,381.8,600.0,0.0
+C  + ink image,pages\page_2_color.png,Computer Vision,vity a / he,86.7,150.0,0.0
+C  + ink image,pages\page_3_color.png,Edge detection,chapter 2 / That is my story / and that is,221.4,450.0,0.0
+C  + ink image,pages\page_4_color.png,Hough transform,That is / om,66.7,150.0,0.0
+C  + ink image,pages\page_5_color.png,Today we learn OpenCV,it is reutter / good for / people to spa,138.1,200.0,0.0
+D  + dictionary (final),pages\page_1_color.png,Hello class,hi man is Gary / for . your . Young / heat and lots,381.8,600.0,0.0
+D  + dictionary (final),pages\page_2_color.png,Computer Vision,v.OY a / he,93.3,150.0,0.0
+D  + dictionary (final),pages\page_3_color.png,Edge detection,chapter 2 / That is my story / and that is,221.4,450.0,0.0
+D  + dictionary (final),pages\page_4_color.png,Hough transform,That is / om,66.7,150.0,0.0
+D  + dictionary (final),pages\page_5_color.png,Today we learn OpenCV,it is reuther / good for / people to spa,138.1,200.0,0.0
